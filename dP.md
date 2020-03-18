@@ -7,6 +7,6 @@ All information about "dotProject" as I know.
 and...
 
 * dotproject mods - https://sourceforge.net/p/dotmods/activity/?page=0&limit=100#5c7e2dc2ee24ca4322d9347d
-* manual of web2project: The web2Project Team  - (https://docs.web2project.net/docs/faq.html)
-* dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/;  http://dothelp.sourceforge.net/)
+* manual of web2project: caseysoftware (The web2Project Team)  - (https://docs.web2project.net/docs/faq.html), (https://github.com/web2project/web2project.github.io)
+* dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/) ; (http://dothelp.sourceforge.net/)
 
