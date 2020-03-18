@@ -15,3 +15,12 @@ and fork "web2project":
 and...
 * dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/) ; (http://dothelp.sourceforge.net/)
 
+
+**Start-team::**
+* Project Management, Direction & Planning: Andrew Eddie (Australia), John Pritchard (Canada), Andrew Ziobro (USA),    Jim Flowers (USA)
+* Hosting and Mentor: Adam Donnison (Australia)
+* Coding: Andrew Eddie, J. Christopher Pereira (Chile)
+* Testing: Alexei Malyshenko (Ukraine)
+* Multi-Language Support: Alexei Malyshenko, J. Christopher Pereira, Richard Korinek (Czechos_lovakia)/
+
+
