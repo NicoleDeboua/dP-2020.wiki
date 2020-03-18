@@ -11,5 +11,7 @@
 
 §3. When translating, sometimes the words offered by auto-translators are not suitable, because the meaning is lost. One of the tasks is to make an adapted translation that corresponds to the exact name of the action or parameter.
 --------------------------------------------------------------------
+§4. Для того чтобы модуль авторизации при входе в программу был на русском языке необходимо: (1) установить в закладке "настройки для всех пользователей" русский язык по умолчанию; (2) установить в закладке "персональные настройки пользователя" русский язык"; (3) в общем конфигураторе программы выбрать "ru". 
 
-
+§4. To the authorization module when entering the program was in Russian: (1) set in the tab "settings for all users" Russian as the default language; (2) to set under "user preferences" Russian as the default language; (3) in General, the Configurator program, select the "ru".
+---------------------------------------------------------------------
