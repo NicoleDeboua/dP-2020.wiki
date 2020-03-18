@@ -6,6 +6,7 @@ All information about "dotProject" as I know.
 
 and adds...
 * dotproject mods - https://sourceforge.net/p/dotmods/activity/?page=0&limit=100#5c7e2dc2ee24ca4322d9347d
+* post "Как мы используем dotProject" - (http://www.deepshiftlabs.com/dev_blog/?p=927&lang=ru)
 
 and fork "web2project":
 * site - (https://web2project.net/)
