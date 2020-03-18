@@ -22,5 +22,6 @@ and...
 * Coding: Andrew Eddie, J. Christopher Pereira (Chile)
 * Testing: Alexei Malyshenko (Ukraine)
 * Multi-Language Support: Alexei Malyshenko, J. Christopher Pereira, Richard Korinek (Czechos_lovakia)/
+* site - http://www.unixservice.com.au/dotproject/docs/
 
 
