@@ -21,7 +21,7 @@ and...
 * Hosting and Mentor: Adam Donnison (Australia)
 * Coding: Andrew Eddie, J. Christopher Pereira (Chile)
 * Testing: Alexei Malyshenko (Ukraine)
-* Multi-Language Support: Alexei Malyshenko, J. Christopher Pereira, Richard Korinek (Czechos_lovakia)/
+* Multi-Language Support: Alexei Malyshenko (Ukraine), J. Christopher Pereira (Chile), Richard Korinek (Czechoslovakia)/
 * site - http://www.unixservice.com.au/dotproject/docs/
 
 
