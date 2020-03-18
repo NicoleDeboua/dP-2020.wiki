@@ -9,7 +9,7 @@ and adds...
 
 and fork "web2project":
 * site - (https://web2project.net/)
-* manual of web2project: caseysoftware (The web2Project Team)  - (https://docs.web2project.net/docs/faq.html), (https://github.com/web2project/web2project.github.io)
+* manual of web2project: caseysoftware (Keith Casey), The web2Project Team  - (https://docs.web2project.net/docs/faq.html), (https://github.com/web2project/web2project.github.io)
 
 and...
 * dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/) ; (http://dothelp.sourceforge.net/)
