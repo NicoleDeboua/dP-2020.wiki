@@ -6,3 +6,7 @@
 
 §2. When translating, sometimes the words offered by auto-translators are not suitable, because the meaning is lost. One of the tasks is to make an adapted translation that corresponds to the exact name of the action or parameter.
 --------------------------------------------------------------------
+§3. Разработчиками сделан универсальный встроенный переводчик, вы в любой момент имеете возможность переименовать любой параметр и сделать так как вам будет удобно в ваших проектах.
+§3. The developers have made a universal built-in translator, you can rename any parameter at any time and make it as convenient for you in your projects.
+--------------------------------------------------------------------
+
