@@ -4,9 +4,13 @@ All information about "dotProject" as I know.
 * author of dotProject: kchisholm (Karen Chisholm) - (https://sourceforge.net/p/dotproject/activity/?page=0&limit=100#5e69c9cb3241d20ac962e208)
 * main site - https://dotproject.net/
 
-and...
-
+and adds...
 * dotproject mods - https://sourceforge.net/p/dotmods/activity/?page=0&limit=100#5c7e2dc2ee24ca4322d9347d
+
+and fork "web2project":
+* site - (https://web2project.net/)
 * manual of web2project: caseysoftware (The web2Project Team)  - (https://docs.web2project.net/docs/faq.html), (https://github.com/web2project/web2project.github.io)
+
+and...
 * dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/) ; (http://dothelp.sourceforge.net/)
 
