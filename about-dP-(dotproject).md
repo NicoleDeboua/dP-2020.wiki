@@ -12,6 +12,10 @@ and fork "web2project":
 * site - (https://web2project.net/)
 * manual of web2project: caseysoftware (Keith Casey), The web2Project Team  - (https://docs.web2project.net/docs/faq.html), (https://github.com/web2project/web2project.github.io)
 
+..and fork "dotpmss":
+* dotpms is fork of dotproject including all modules and language locale (mohammad1102)
+* http://sf.net/projects/dotpms  (2015-05-22)
+
 and...
 * dotHelp: eddieajau (Andrew Eddie) - (https://sourceforge.net/u/eddieajau/profile/) ; (http://dothelp.sourceforge.net/)
 
