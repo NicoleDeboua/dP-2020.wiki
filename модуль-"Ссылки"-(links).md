@@ -11,12 +11,8 @@
 ---
 
 ## Module Overview
-The links module is an alternative resource where you can store quick links for reference and assign them to [Projects](/modules/projects.html) or [Task](/modules/tasks.html).
-This is particularly useful to store client or vendor websites, but can be used for a number of purposes including links to external project files.
+The links module is an alternative resource where you can store quick links for reference and assign them to "Projects" or "Task". This is particularly useful to store client or vendor websites, but can be used for a number of purposes including links to external project files.
 
-## Module Overview
-The links module is an alternative resource where you can store quick links for reference and assign them to [Projects](/modules/projects.html) or [Task](/modules/tasks.html).
-This is particularly useful to store client or vendor websites, but can be used for a number of purposes including links to external project files.
 
 ### Contacts List View (Links Index)
 The links index page contains a number of tabs which can be defined via the system administration > Lookup Values. These tabs are used primarily to help you categorize all of your link resources so you can access them quickly.
