@@ -16,9 +16,6 @@ The links module is an alternative resource where you can store quick links for 
 This is particularly useful to store client or vendor websites, but can be used for a number of purposes including links to external project files.
 
 ### Contacts List View (Links Index)
-
-<a href="/assets/docs/links/index.png"><img src="/assets/docs/links/thumb-index.png" /></a>
-
 The links index page contains a number of tabs which can be defined via the system administration > Lookup Values. These tabs are used primarily to help you categorize all of your link resources so you can access them quickly.
 For each tab there is a table which contains a list of available links along with usefull information about the link.
 
@@ -35,9 +32,6 @@ From this page you can:
 * View the date and time the link was added.
 
 ### Links Add/Edit (Links addedit)
-
-<a href="/assets/docs/links/addedit.png"><img src="/assets/docs/links/thumb-addedit.png" /></a>
-
 To add a new link, click on the “New Link” button in the upper right corner of the Link module.
 
 From this page you can:
