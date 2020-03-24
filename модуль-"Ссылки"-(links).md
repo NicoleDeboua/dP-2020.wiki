@@ -4,11 +4,8 @@
 * category: core-module
 * module_path: links
 * module_creator: dotProject
-* module_devs: web2project
-* module_version: 3.3
+* module_version: 3.3.x
 
-
----
 
 ## Module Overview
 The links module is an alternative resource where you can store quick links for reference and assign them to "Projects" or "Task". This is particularly useful to store client or vendor websites, but can be used for a number of purposes including links to external project files.
@@ -42,7 +39,6 @@ From this page you can:
 * Insert the actual link.
 
 Note: The name you assign to the link will be what is shown in the links index. Clicking on the name will activate the link you assign.
-
 
 
 * module_source: https://github.com/web2project/web2project
