@@ -1,15 +1,14 @@
 
-title: Links Module
-layout: module
-category: core-module
+* module_name: Links
+* layout: module
+* category: core-module
+* module_path: links
+* module_creator: dotProject
+* module_devs: web2project
+* module_version: 3.3
 
-module_name: Links
-module_path: links
-module_creator: dotProject
-module_devs: web2project
-module_version: 3.3
-module_source: https://github.com/web2project/web2project
-module_download: http://github.com/web2project/web2project/archive/master.zip
+
+
 ---
 
 ## Module Overview
@@ -97,3 +96,9 @@ Type a description
 Insert the actual link.
 
 Note: The name you assign to the link will be what is shown in the links index. Clicking on the name will activate the link you assign.
+
+
+
+* module_source: https://github.com/web2project/web2project
+
+* module_download: http://github.com/web2project/web2project/archive/master.zip
