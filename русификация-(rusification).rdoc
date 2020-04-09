@@ -1,6 +1,6 @@
 §1. По идеологии разработчиков каждый модуль имеет свой собственный файл локализации, который может находиться в общей папке "dP/locales/ru" или в локальной папке модуля "dP/modules/name-x/locales/ru".
 
-§1. According to the developers' ideology, each module has its own localization file. It's can be located in a shared folder "dP/locales/ru" или в локальной папке модуля "dP/modules/name-x/locales/ru".
+§1. According to the developers' ideology, each module has its own localization file. It's can be located in a shared folder "dP/locales/ru" or local directory of module "dP/modules/name-x/locales/ru".
 
 --------------------------------------------------------------
 §2. Разработчиками сделан универсальный встроенный переводчик, вы в любой момент имеете возможность переименовать любой параметр и сделать так как вам будет удобно в ваших проектах.
@@ -15,3 +15,4 @@
 
 §4. To the authorization module when entering the program was in Russian: (1) set in the tab "settings for all users" Russian as the default language; (2) to set under "user preferences" Russian as the default language; (3) in General, the Configurator program, select the "ru".
 ---------------------------------------------------------------------
+§5. Внимание!!! Перевод может браться из различных файлов: из общих, из системных, из локальных. Также сами файлы локализации могут находиться в общей папке приложения или в локальной папке самого модуля. Иногда вообще не прописан параметр в файле локализации, а находится непосредственно внутри модуля. В этом трудность локализации. 
